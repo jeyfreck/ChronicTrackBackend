@@ -8,7 +8,4 @@ import com.chronicktrack.chronictrack.entity.Consultation;
 
 public interface  ConsultationRepository extends JpaRepository<Consultation, Long>{
  List<Consultation> findByPatientId(Long patientId);
-public Consultation create(Consultation consultation);
-
-
 }

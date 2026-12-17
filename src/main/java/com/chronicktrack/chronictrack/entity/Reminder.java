@@ -30,6 +30,8 @@ private LocalDateTime dateTime;
 @JoinColumn(name = "treatment_id")
 private Treatment treatment;
 
+@ManyToOne
+@JoinColumn(name = "user_id")
 private User user;
 
 public Reminder(){}

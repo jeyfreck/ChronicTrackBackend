@@ -21,11 +21,11 @@ this.passwordEncoder = new BCryptPasswordEncoder();
 
 @Override
 public User register(User user) {
-if(userRepository.existByEmail(user.getEmail())){
+if(userRepository.existsByEmail(user.getEmail())){
 throw new IllegalArgumentException("Email already in use");
 }
 
-if(userRepository.existByUsername(user.getUsername())){
+if(userRepository.existsByUsername(user.getUsername())){
 throw new IllegalArgumentException("Username already in use");
 }
 user.setPassword(passwordEncoder.encode(user.getPassword()));

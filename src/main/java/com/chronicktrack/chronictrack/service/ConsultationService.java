@@ -5,9 +5,12 @@ import java.util.List;
 import java.util.Optional;
 import java.util.stream.Collectors;
 
+import org.springframework.stereotype.Service;
+
 import com.chronicktrack.chronictrack.entity.Consultation;
 import com.chronicktrack.chronictrack.repository.ConsultationRepository;
 
+@Service
 public class ConsultationService {
 
     
